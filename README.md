@@ -33,3 +33,8 @@ Le 25 domande derivano dal PDF «Le voci dell’epica» e dagli appunti «Dal li
 ## Stato dei test
 
 La partita locale completa e l'invio del primo checkpoint sono stati simulati. Un URL /exec è configurato nella repository, ma non ho potuto verificarne l'accessibilità dal mio ambiente. Il collaudo reale richiede una lettura JSON riuscita dalla Web App e una prova di scrittura con più telefoni.
+
+
+## Riuso in altri progetti
+
+[Inventario dei componenti riutilizzabili](docs/COMPONENTI-RIUTILIZZABILI.md): API, funzioni, applicazioni, dipendenze e limiti.
